@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "355483535200",
+    "project_id": "examnest-admin",
+    "storage_bucket": "examnest-admin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355483535200:android:8e4e9176f5a0a850628005",
+        "android_client_info": {
+          "package_name": "com.example.examnestadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqoB74_SoBVXxVrduEOTtxe3JYtN7Kvws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
